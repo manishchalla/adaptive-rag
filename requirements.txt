@@ -1,0 +1,14 @@
+langchain
+langgraph 
+qdrant-client 
+sentence-transformers 
+rank-bm25 
+ragas 
+pdfplumber 
+fastapi 
+uvicorn 
+python-dotenv 
+pyyaml 
+pytest 
+httpx 
+groq
